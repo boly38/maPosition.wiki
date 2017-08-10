@@ -6,9 +6,13 @@ Pour l'instant ce wiki recense uniquement les idées d'évolution (non classées
 
 *liste non ordonnée*
 
+* se renseigner sur le compte munzee utilisé (par le projet munzee lab): aspect juridique
+* tester et éventuellement 'brider' le zoom accessible suivant le type de POI (éviter de flooder les endpoints utilisés)
+* voir et tester des possibles mises en cache des requêtes de POI par zone ?
 * récupérer les caches de geocaching.com ; voir techniquement: l'API semble réservées aux partenaires..
 * récupérer les caches d'opencaching.fr/de
-
+* ajouter un autre fond de carte (ex. vue satellite)
+* ajouter une popin "paramètres", pour choisir certaines options.
 
 ## Liste des idées d'évolution - page web autre
 * page "mobilité", cf paragraphe dédié
