@@ -6,6 +6,7 @@ Pour l'instant ce wiki recense uniquement les idées d'évolution (non classées
 
 *liste non ordonnée*
 
+* icones WM suivant le type d'icone ([exemple](http://www.waymarking.com/dyn_img/bubble.aspx?path=doorway))
 * se renseigner sur le compte munzee utilisé (par le projet munzee lab): aspect juridique
 * tester et éventuellement 'brider' le zoom accessible suivant le type de POI (éviter de flooder les endpoints utilisés)
 * voir et tester des possibles mises en cache des requêtes de POI par zone ?
