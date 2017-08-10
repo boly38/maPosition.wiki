@@ -14,7 +14,7 @@ Pour l'instant ce wiki recense uniquement les idées d'évolution (non classées
 * récupérer les caches d'opencaching.fr/de
 * ajouter un autre fond de carte (ex. vue satellite)
 * ajouter une popin "paramètres", pour choisir certaines options.
-* autres POI possibles en vrac: [falling fruit](https://fallingfruit.org/?locale=frhttps://fallingfruit.org/?locale=fr), ingress/pokemon, ...
+* autres POI possibles en vrac: [falling fruit](https://fallingfruit.org/?locale=frhttps://fallingfruit.org/?locale=fr), ingress/pokemon, [...](http://wiki.openstreetmap.org/wiki/RU:List_of_OSM-based_services)
 
 ## Liste des idées d'évolution - page web autre
 * page "mobilité", cf paragraphe dédié
