@@ -14,7 +14,10 @@ Pour l'instant ce wiki recense uniquement les idées d'évolution (non classées
 * récupérer les caches d'opencaching.fr/de
 * ajouter un autre fond de carte (ex. vue satellite)
 * ajouter une popin "paramètres", pour choisir certaines options.
-* autres POI possibles en vrac: ingress/pokemon, [...](http://wiki.openstreetmap.org/wiki/RU:List_of_OSM-based_services)
+* autres POI possibles en vrac: 
+** [boites à lire](https://boite-a-lire.com/)
+** ingress/pokemon,
+** [...](http://wiki.openstreetmap.org/wiki/RU:List_of_OSM-based_services)
 
 ## Liste des idées d'évolution - page web autre
 * page "mobilité", cf paragraphe dédié
