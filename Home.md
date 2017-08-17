@@ -6,9 +6,9 @@ Pour l'instant ce wiki recense uniquement les idées d'évolution (non classées
 
 *liste non ordonnée*
 
+* afficher et 'brider' le niveau de zoom accessible suivant le type de POI (éviter de flooder les endpoints utilisés)
 * icones WM suivant le type d'icone ([exemple](http://www.waymarking.com/dyn_img/bubble.aspx?path=doorway))
 * se renseigner sur le compte munzee utilisé (par le projet munzee lab): aspect juridique
-* tester et éventuellement 'brider' le zoom accessible suivant le type de POI (éviter de flooder les endpoints utilisés)
 * voir et tester des possibles mises en cache des requêtes de POI par zone ?
 * récupérer les caches de geocaching.com ; voir techniquement: l'API semble réservées aux partenaires..
 * récupérer les caches d'opencaching.fr/de
